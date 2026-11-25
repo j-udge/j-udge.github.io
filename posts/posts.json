@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "bayesian-optimization",
+    "title": "Bayesian Optimization",
+    "date": "2026-11-25",
+    "summary": "An intuitive walkthrough of Bayesian Optimization for expensive black-box functions using surrogate models (Gaussian Processes) and Upper Confidence Bound (UCB) acquisition functions.",
+    "file": "posts/bayesian-optimization.md"
+  },
+  {
+    "slug": "welcome",
+    "title": "Welcome to My Blog",
+    "date": "2026-11-24",
+    "summary": "An introduction to this personal website and what I plan to share here.",
+    "file": "posts/welcome.md"
+  }
+]

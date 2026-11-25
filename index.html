@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Adhikari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="Aryan Adhikari Home">
+        <span class="ink-dot" aria-hidden="true"></span>
+        <span class="brand-name">ARYAN ADHIKARI</span>
+      </a>
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link" data-route="home">01. HOME</a>
+        <a href="#blogs" class="nav-link" data-route="blogs">02. BLOGS</a>
+        <a href="#cv" class="nav-link" data-route="cv">03. CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container main-content">
+    <!-- Home View -->
+    <section id="view-home" class="view" hidden>
+      <div class="hero-box bg-grid-pattern">
+        <div class="hero-status-bar">
+          <span class="status-label">STATUS // AVAILABLE FOR RESEARCH &amp; ENGINEERING</span>
+          <span class="role-label"> Student RESEARCHER &amp; ENGINEER</span>
+        </div>
+
+        <div class="hero-main">
+          <div class="hero-text">
+            <h1 class="hero-title">Aryan Adhikari</h1>
+            <p class="hero-bio">
+              Hello! I am an undergraduate student and researcher in Polymer Science and Engineering with a strong interest in applying machine learning and computational methods to solve complex problems in materials science. This is my personal website where I share some of my technical notes that I learned during my reseach endevors. I also sometimes share my experiences of being an international student in US, as I am from Nepal. Feel free to reach out to me as I am looking forward to connect. Most of the written content and tech blogs are human written as this is more like a passion for me. If you enjoyed let me know! Thanks
+            </p>
+            <div class="hero-actions">
+              <a href="https://github.com/j-udge" target="_blank" rel="noopener noreferrer" class="btn-rect">GITHUB &nearr;</a>
+              <a href="https://scholar.google.com/citations?user=LfCjZ-UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="btn-rect">GOOGLE SCHOLAR &nearr;</a>
+              <a href="mailto:AryanAdhikari@usm.edu" class="btn-rect">EMAIL &nearr;</a>
+            </div>
+          </div>
+
+          <div class="hero-avatar-wrap">
+            <img
+              src="assets/Headshot.jpg"
+              alt="Aryan Adhikari portrait"
+              class="avatar"
+              width="120"
+              height="120"
+            />
+          </div>
+        </div>
+      </div>
+
+      <section class="latest-notes-box">
+        <div class="latest-notes-header">
+          <h2>LATEST TECHNICAL NOTES</h2>
+          <a href="#blogs" class="view-all-link">ALL POSTS &rarr;</a>
+        </div>
+        <div id="recent-blogs-list" class="notes-list">
+          <p class="muted mono">LOADING RECENT POSTS...</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- Blogs List View -->
+    <section id="view-blogs" class="view" hidden>
+      <div class="page-header">
+        <span class="page-kicker mono">ARCHIVE // TECHNICAL WRITING</span>
+        <h1 class="page-title">Blogs</h1>
+      </div>
+      <div id="all-blogs-list" class="blogs-divide-list">
+        <p class="muted mono">LOADING POSTS...</p>
+      </div>
+    </section>
+
+    <!-- Blog Post Reader View -->
+    <section id="view-post" class="view" hidden>
+      <button id="back-to-blogs" class="back-btn" type="button">&larr; BACK TO BLOGS</button>
+      <article id="post-reader" class="post-reader">
+        <header class="post-reader-header">
+          <div id="post-meta" class="post-meta mono"></div>
+          <h1 id="post-title" class="post-reader-title"></h1>
+        </header>
+        <div id="post-body" class="prose-monochrome"></div>
+      </article>
+    </section>
+
+    <!-- CV View -->
+    <section id="view-cv" class="view" hidden>
+      <div class="page-header">
+        <span class="page-kicker mono">RECORD // CURRICULUM VITAE</span>
+        <h1 class="page-title">Aryan Adhikari</h1>
+        <div class="cv-contact mono">
+          <span>+1-601-658-6102</span>
+          <span class="sep" aria-hidden="true">|</span>
+          <a href="mailto:aryanjudgeadhikari@gmail.com">aryanjudgeadhikari@gmail.com</a>
+          <span class="sep" aria-hidden="true">|</span>
+          <a href="https://github.com/j-udge" target="_blank" rel="noopener noreferrer">github.com/j-udge</a>
+        </div>
+        <p class="cv-summary">
+          Polymer Science and Engineering undergraduate working across machine learning interatomic potentials (MLIPs), active learning, generative molecular design, and computer simulations.
+        </p>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="cv-section-title">01 // EDUCATION</h2>
+        <div class="cv-list">
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>The University of Southern Mississippi &mdash; Hattiesburg, MS</strong>
+              <span class="cv-date mono">EXPECTED MAY 2029</span>
+            </div>
+            <div class="cv-org">B.S. in Polymer Science and Engineering with Minors in Computer Science &amp; Chemistry</div>
+            <p class="cv-desc mono">GPA: 4.00 / 4.00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="cv-section-title">02 // EXPERIENCE</h2>
+        <div class="cv-list">
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Montemore Research Group, Tulane University &mdash; New Orleans, LA (Remote)</strong>
+              <span class="cv-date mono">SEP 2026 &ndash; PRESENT</span>
+            </div>
+            <div class="cv-org">Undergraduate Researcher</div>
+            <ul class="cv-bullets">
+              <li>Simulated trans-furfural adsorption on copper surfaces with MACE&rsquo;s (an open source tool) machine learning interatomic potentials (MLIPs), matching published -0.776 eV energies and mapping how molecular orientation shifts binding strength.</li>
+              <li>Configured VASP (Vienna Ab initio Simulation Package) quantum-mechanical (Density Functional Theory) relaxation workflows on LONI supercomputers to generate ground-truth training data for fine-tuning MLIPs.</li>
+            </ul>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Computing Meets Green Chemistry IRLC, The University of Southern Mississippi &mdash; Hattiesburg, MS</strong>
+              <span class="cv-date mono">SEP 2026 &ndash; PRESENT</span>
+            </div>
+            <div class="cv-org">Undergraduate Research Fellow (Jimmy A. Payne Foundation)</div>
+            <ul class="cv-bullets">
+              <li>Selected as 1 of 9 fellows to apply machine learning to green chemistry, modeling how palladium binds to Tobacco Mosaic Virus (TMV) nanotube templates.</li>
+            </ul>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Ma Research Group, The University of Southern Mississippi &mdash; Hattiesburg, MS</strong>
+              <span class="cv-date mono">JAN 2026 &ndash; AUG 2026</span>
+            </div>
+            <div class="cv-org">Undergraduate Researcher</div>
+            <ul class="cv-bullets">
+              <li>Benchmarked spatial sampling methods (Sobol, Halton) against literature polymer datasets, using t-SNE visualizations to test how reliably models converge under scarce data.</li>
+              <li>Ran scaling-law experiments pitting dataset size (D) against molecular fingerprint length (N), showing that more training data drives steady accuracy gains while larger fingerprints plateau.</li>
+              <li>Trained a Variational Autoencoder (VAE) with Bayesian optimization to generate candidate molecules, filtering outputs for real-world lab manufacturability.</li>
+              <li>Investigated the cold-start problem in active learning with Random Forests, finding that larger initial seed sets cut run-to-run variance without changing the final error curve.</li>
+            </ul>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Peblink &mdash; Remote</strong>
+              <span class="cv-date mono">MAY 2026 &ndash; AUG 2026</span>
+            </div>
+            <div class="cv-org">Telemedicine Engineering Intern</div>
+            <ul class="cv-bullets">
+              <li>Engineered a Convolutional Neural Network (CNN) with software and clinical teammates to detect early-stage colorectal cancer, reaching 98% accuracy on clinical datasets.</li>
+              <li>Shipped predictive ML models behind REST APIs and wrote technical SOPs so clinical and engineering teams could deploy and maintain the pipeline.</li>
+            </ul>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Cyber Innovation Lab, The University of Southern Mississippi &mdash; Hattiesburg, MS</strong>
+              <span class="cv-date mono">AUG 2025 &ndash; FEB 2026</span>
+            </div>
+            <div class="cv-org">Undergraduate Researcher</div>
+            <ul class="cv-bullets">
+              <li>Developed PyTorch pipelines for an LSTM-CNN model that flags insider threats in system logs, writing custom weighted loss functions to fix severe class imbalance and cutting training time under one hour.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="cv-section-title">03 // PROJECTS</h2>
+        <div class="cv-list">
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Periheal</strong>
+              <span class="cv-date mono">MAR 2026 &ndash; PRESENT</span>
+            </div>
+            <div class="cv-org">Biomedical Engineering &amp; Global Health</div>
+            <ul class="cv-bullets">
+              <li>Prototyped a dual-layer chitosan-hydrogel wound patch, using Bayesian optimization and Gaussian processes to tune crosslinking strength and antibacterial performance.</li>
+            </ul>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>Latse</strong>
+              <span class="cv-date mono">JAN 2026 &ndash; APR 2026</span>
+            </div>
+            <div class="cv-org">Mobile Health &amp; Data Tracking</div>
+            <ul class="cv-bullets">
+              <li>Built an offline-first mobile health app for trekkers that combines GPS elevation, weather APIs, and symptom logs with an LLM to flag altitude sickness risk.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="cv-section-title">04 // PUBLICATIONS &amp; PRESENTATIONS</h2>
+        <div class="cv-list">
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <strong>DANTE.v2: A Scenario-Specific Breakdown of an LSTM-based Approach to Predict Insider Threat on Daily System Logs.</strong>
+              <span class="cv-date mono">2026</span>
+            </div>
+            <div class="cv-org">41st International Conference on Computers and Their Applications (CATA 2026) | Also accepted at Mississippi Academy of Sciences (MAS)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="cv-section-title">05 // HONORS &amp; AWARDS</h2>
+        <ul class="cv-skills">
+          <li><span class="mono skill-key">COMPUTING MEETS GREEN CHEMISTRY FELLOWSHIP (2026&ndash;2027):</span> Funded by the Jimmy A. Payne Foundation (1 of 4 cohort recipients).</li>
+          <li><span class="mono skill-key">1ST PLACE, BANK WARS FINTECH COMPETITION (2026):</span> First place in USM&rsquo;s largest financial technology competition.</li>
+          <li><span class="mono skill-key">INTERNATIONAL PSYCHOLOGY OLYMPIAD (IPsyO) SILVER MEDALIST (2024):</span> Independent research on emotion-recognizing AI.</li>
+          <li><span class="mono skill-key">ACADEMIC HONORS:</span> President&rsquo;s List, Dean&rsquo;s List, and Presidential Scholarship (Full Tuition &amp; Housing).</li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <h2 class="cv-section-title">06 // TECHNICAL SKILLS</h2>
+        <ul class="cv-skills">
+          <li><span class="mono skill-key">LANGUAGES &amp; HPC:</span> Python (PyTorch, TensorFlow, Scikit-Learn, GPyTorch, Pandas, NumPy), Linux/HPC (LONI), LaTeX</li>
+          <li><span class="mono skill-key">TOOLS &amp; FRAMEWORKS:</span> MACE, VASP, RDKit, Morgan Fingerprints, Git/GitHub, REST APIs, Jupyter, Google Colab</li>
+          <li><span class="mono skill-key">LAB &amp; MATERIALS:</span> Injection Molding, DSC, Extrusion, SEM</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="mono">&copy; <span id="footer-year"></span> ARYAN ADHIKARI</span>
+      <span class="mono">ARCHITECTURAL MONOCHROME</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
