@@ -11,9 +11,7 @@ Mathematically, the operation becomes as follows:
 ![Figure 1](assets/bayesian-optimization/fig1.png)
 *Figure 1*
 
-Here, we are looking for such an x subset of X for which the function f(x) is maximum. However, we do not know what the function looks like or what kinds of values it gives.
-
-The diagram essentially is showing the situation in the mathematical form where we are trying to find an x which is inside the set X for which f(x) is maximum. Let's now depict that situation in a graph. Instead of depicting the ground and depth, I will simply move the distribution to the X-axis just for the sake of simpler visualization.
+The diagram essentially is showing the situation in the mathematical form where we are trying to find an x ∈ X for which f(x) is maximum. Let's now depict that situation in a graph. Instead of depicting the ground and depth, I will simply move the distribution to the X-axis just for the sake of simpler visualization.
 
 ![Figure 2](assets/bayesian-optimization/fig2.png)
 *Figure 2*
@@ -24,7 +22,7 @@ In the graph we can clearly see that y is max around x=8, making it the global m
 
 Now let's explore how Bayesian Optimization seeks to solve this problem.
 
-First, the optimization seeks to build a sequence of evaluation points. As you would imagine, we need to try and drill underneath at least a few times to understand the distribution. Assume, X0 be the initial design. Then the algorithm produces points x1, x2, .. until such an x is found for which f(x) is maximum. But, as discussed above, we can’t choose the points at random. We need to identify a way of choosing the next xn+1 such that we can arrive at the xmax with the least steps. For that we utilize probabilistic models that try to draw the unknown objective function when presented with unknown constraints.
+First, the optimization seeks to build a sequence of evaluation points. As you would imagine, we need to try and drill underneath at least a few times to understand the distribution. Assume, X<sub>0</sub> be the initial design. Then the algorithm produces points x1, x2, .. until such an x is found for which f(x) is maximum. But, as discussed above, we can’t choose the points at random. We need to identify a way of choosing the next xn+1 such that we can arrive at the x<sub>max</sub> with the least steps. For that we utilize probabilistic models that try to draw the unknown objective function when presented with unknown constraints.
 
 Gaussian process regression is the standard probabilistic model that is utilized for Bayesian Optimization. There are other models too such as, Tree-structured Parzen Estimators (TPE), random forests, Bayesian neural networks (BNNs), etc. Probabilistic models also referred as Surrogate Models help us by providing both mean prediction and a measure of uncertainty at any point in the input space, which are both important for our next important part: Acquisition Functions.
 
